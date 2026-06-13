@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Haven - Restaurant</title>  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!-- Header Top Section -->
+    <div class="header-top bg-dark text-light py-2 px-3 d-flex flex-wrap justify-content-between align-items-center border-bottom border-secondary">
+        <div class="contact-info text-sm">
+            <span class="me-3"><i class="fas fa-envelope text-warning me-1"></i> info@gourmethaven.com</span>
+            <span><i class="fas fa-phone text-warning me-1"></i> +123 456 7890</span>
+        </div>
+        <div class="top-links">
+            <span id="current-date-time" class="me-3 text-warning font-monospace text-sm"></span>
+            <a href="reservation.html" class="text-light me-3 text-decoration-none"><i class="fas fa-calendar-check text-warning me-1"></i> Book a Table</a>
+            <a href="login.html" class="text-light me-2 text-decoration-none"><i class="fas fa-sign-in-alt me-1"></i> Login</a>
+            <span class="text-secondary">|</span>
+            <a href="signup.html" class="text-light ms-2 text-decoration-none"><i class="fas fa-user-plus me-1"></i> Register</a>
+        </div>
+    </div>
+ <!-- Navigation Section (Full container wide with hover effect) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top main-navbar">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold text-warning fs-3" href="index.html">
+                <i class="fas fa-utensils me-2"></i>Gourmet Haven
+            </a>
+            <button class="navbar-brand navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-medium">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reservation.html">Reservation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item d-lg-none"><a class="nav-link" href="login.html">Login/Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+ <!-- Banner Section -->
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="min-height: 500px; height: 70vh; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200'); background-size: cover; background-position: center;">
+                <div class="carousel-caption d-flex flex-column h-100 justify-content-center align-items-center">
+                    <h1 class="display-3 fw-bold text-warning mb-3 animate__animated animate__fadeInDown">Exquisite Dining Experience</h1>
+                    <p class="lead mb-4 fs-4">Taste the masterpiece prepared by world-class chefs.</p>
+                    <a href="reservation.html" class="btn btn-warning btn-lg px-4 py-3 fw-bold text-uppercase shadow">Book a Table</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="min-height: 500px; height: 70vh; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200'); background-size: cover; background-position: center;">
+                <div class="carousel-caption d-flex flex-column h-100 justify-content-center align-items-center">
+                    <h1 class="display-3 fw-bold text-warning mb-3">Savor Every Bite</h1>
+                    <p class="lead mb-4 fs-4">Fresh ingredients, rich flavors, unforgettable moments.</p>
+                    <a href="menu.html" class="btn btn-warning btn-lg px-4 py-3 fw-bold text-uppercase shadow">Explore Our Menu</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+<!--Chef's Recommendation Section -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-dark">Chef's Recommendation</h2>
+                <div class="bg-warning mx-auto" style="width: 60px; height: 3px;"></div>
+            </div>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="position-relative overflow-hidden rounded shadow">
+                        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=600" class="img-fluid hover-zoom" alt="Premium Steak">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <span class="badge bg-warning text-dark mb-2 px-3 py-2 fw-bold text-uppercase">Featured Meal</span>
+                    <h3 class="fw-bold mb-3">Wagyu Ribeye Steak with Herb Butter</h3>
+                    <p class="text-muted leading-relaxed">Experience ultimate luxury with our A5 graded Wagyu Ribeye, perfectly seared to a medium-rare state. It is elegantly served alongside charcoal-roasted root vegetables, truffle mashed potatoes, and a decadent block of garlic-herb butter compound that melts on contact.</p>
+                    <ul class="list-unstyled my-4 row g-2">
+                        <div class="col-6"><i class="fas fa-check-circle text-warning me-2"></i>100% Authentic Wagyu</div>
+                        <div class="col-6"><i class="fas fa-check-circle text-warning me-2"></i>Organic Sides</div>
+                        <div class="col-6"><i class="fas fa-check-circle text-warning me-2"></i>Chef Signature Sauce</div>
+                        <div class="col-6"><i class="fas fa-check-circle text-warning me-2"></i>Gluten-Free Available</div>
+                    </ul>
+                    <a href="dish-detail.html" class="btn btn-dark btn-lg px-4 shadow">View Recipe Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Customer Testimonials Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">What Our Customers Say</h2>
+                <div class="bg-warning mx-auto" style="width: 60px; height: 3px;"></div>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="card border-0 h-100 shadow-sm p-4 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-quote-left text-warning fs-1 mb-3 d-block"></i>
+                            <p class="card-text text-muted italic fs-5">"The Truffle Mushroom Pizza was out of this world! Perfect crust, and the atmosphere was vibrant yet cozy. Service was remarkably fast."</p>
+                            <div class="mt-4">
+                                <h6 class="fw-bold mb-0">John Doe</h6>
+                                <small class="text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card border-0 h-100 shadow-sm p-4 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-quote-left text-warning fs-1 mb-3 d-block"></i>
+                            <p class="card-text text-muted italic fs-5">"The Wagyu Ribeye is easily the best steak I've had in years. Phenomenal hospitality, this has quickly become our favorite dining spot."</p>
+                            <div class="mt-4">
+                                <h6 class="fw-bold mb-0">Sarah Smith</h6>
+                                <small class="text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription Section -->
+    <section class="py-5 bg-dark text-light border-top border-bottom border-secondary">
+        <div class="container text-center py-3">
+            <h3 class="fw-bold text-warning mb-2">Join Our Newsletter</h3>
+            <p class="text-secondary mb-4">Subscribe to receive exclusive deals, secret recipes, and event updates.</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form class="input-group mb-3">
+                        <input type="email" class="form-control bg-dark text-light border-secondary" placeholder="Enter your email address" required>
+                        <button class="btn btn-warning fw-bold px-4" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer -->
+    <footer id="contact" class="bg-dark text-secondary pt-5 pb-3">
+        <div class="container text-md-start text-center">
+            <div class="row g-4">
+                <div id="about" class="col-md-4">
+                    <h5 class="text-warning fw-bold mb-3"><i class="fas fa-utensils me-2"></i>Gourmet Haven</h5>
+                    <p class="text-sm">We provide an unforgettable culinary journey using only sustainable, freshly gathered organic products from trusted local farms.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-light fw-bold mb-3">Opening Timings</h5>
+                    <ul class="list-unstyled text-sm">
+                        <li class="mb-2">Monday - Friday: <span class="text-light">11:00 AM - 10:00 PM</span></li>
+                        <li class="mb-2">Saturday - Sunday: <span class="text-light">09:00 AM - 11:00 PM</span></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-light fw-bold mb-3">Follow Us</h5>
+                    <div class="social-links fs-4 mb-3">
+                        <a href="#" class="text-secondary me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-secondary me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-secondary me-3"><i class="fab fa-twitter"></i></a>
+                    </div>
+                    <p class="text-sm"><i class="fas fa-map-marker-alt me-2 text-warning"></i>123 Culinary Street, Food City</p>
+                </div>
+            </div>
+            <hr class="border-secondary mt-5">
+            <div class="text-center pt-2 text-sm">
+                <p>&copy; 2026 Gourmet Haven. All Rights Reserved. Designed according to Specifications.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>

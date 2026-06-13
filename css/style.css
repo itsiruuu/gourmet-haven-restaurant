@@ -1,0 +1,122 @@
+/* ===================================
+   NAVBAR STYLES
+=================================== */
+@media (min-width: 992px) {
+
+    .main-navbar .navbar-nav .nav-item .nav-link {
+        position: relative;
+        padding: 0.5rem 1.2rem;
+        transition: color 0.3s ease;
+    }
+
+    .main-navbar .navbar-nav .nav-item .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background-color: #ffc107;
+        transition: width 0.3s ease, left 0.3s ease;
+    }
+
+    .main-navbar .navbar-nav .nav-item:hover .nav-link::after {
+        width: 80%;
+        left: 10%;
+    }
+
+    .main-navbar .navbar-nav .nav-item:hover .nav-link {
+        color: #ffc107 !important;
+    }
+}
+
+
+/* ===================================
+   CAROUSEL STYLES
+=================================== */
+.carousel-item {
+    height: 75vh;
+    min-height: 450px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* ===================================
+   DISH SECTION
+=================================== */
+.dish-card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.dish-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+
+/* ===================================
+   IMAGE HOVER EFFECT
+=================================== */
+.hover-zoom {
+    transition: transform 0.5s ease;
+}
+
+.hover-zoom:hover {
+    transform: scale(1.05);
+}
+
+
+/* ===================================
+   MENU CARD STYLES
+=================================== */
+.card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+
+/* ===================================
+   TYPOGRAPHY
+=================================== */
+.text-sm {
+    font-size: 0.875rem;
+}
+
+
+/* ===================================
+   DISH IMAGE ZOOM EFFECT
+=================================== */
+.img-zoom-container {
+    position: relative;
+    overflow: hidden;
+    cursor: zoom-in;
+}
+
+.img-zoom-container img {
+    transition: transform 0.3s ease;
+}
+
+.img-zoom-container:hover img {
+    transform: scale(1.5);
+}
+
+
+/* ===================================
+   SOCIAL MEDIA LINKS
+=================================== */
+.social-links a:hover {
+    color: #ffc107 !important;
+}
